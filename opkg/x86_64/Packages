@@ -40,35 +40,35 @@ Architecture: all
 Filename: passwall/27.1.1-1/23.05-24.10_luci-i18n-passwall-zh-cn_27.1.1_all.ipk
 Size: 23871
 
-Package: luci-i18n-passwall2-ru
-Version: 26.12.1
-Architecture: all
-Filename: passwall2/26.12.1-1/luci-i18n-passwall2-ru_26.12.1_all.ipk
-Size: 26092
-
 Package: luci-i18n-passwall2-fa
-Version: 26.12.1
+Version: 27.1.1
 Architecture: all
-Filename: passwall2/26.12.1-1/luci-i18n-passwall2-fa_26.12.1_all.ipk
-Size: 24940
+Filename: passwall2/27.1.1-1/luci-i18n-passwall2-fa_27.1.1_all.ipk
+Size: 25259
 
-Package: luci-i18n-passwall2-zh-tw
-Version: 26.12.1
+Package: luci-i18n-passwall2-ru
+Version: 27.1.1
 Architecture: all
-Filename: passwall2/26.12.1-1/luci-i18n-passwall2-zh-tw_26.12.1_all.ipk
-Size: 22046
-
-Package: luci-app-passwall2
-Version: 26.12.1-r1
-Architecture: all
-Filename: passwall2/26.12.1-1/luci-app-passwall2_26.12.1-r1_all.ipk
-Size: 384825
+Filename: passwall2/27.1.1-1/luci-i18n-passwall2-ru_27.1.1_all.ipk
+Size: 26479
 
 Package: luci-i18n-passwall2-zh-cn
-Version: 26.12.1
+Version: 27.1.1
 Architecture: all
-Filename: passwall2/26.12.1-1/luci-i18n-passwall2-zh-cn_26.12.1_all.ipk
-Size: 21785
+Filename: passwall2/27.1.1-1/luci-i18n-passwall2-zh-cn_27.1.1_all.ipk
+Size: 22031
+
+Package: luci-app-passwall2
+Version: 27.1.1-r1
+Architecture: all
+Filename: passwall2/27.1.1-1/luci-app-passwall2_27.1.1-r1_all.ipk
+Size: 401085
+
+Package: luci-i18n-passwall2-zh-tw
+Version: 27.1.1
+Architecture: all
+Filename: passwall2/27.1.1-1/luci-i18n-passwall2-zh-tw_27.1.1_all.ipk
+Size: 22319
 
 Package: luci-app-shadowsocks-without-ipset
 Version: 2.1.1-1
